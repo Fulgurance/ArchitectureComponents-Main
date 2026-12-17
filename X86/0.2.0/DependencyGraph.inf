@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    33308251fad88230c3ee746068f45e685be91fecaca4ad943319267d9cbd3d427eca8629ef209abd16a8aeba5ccfd09bb06cc95f818117afae5bdafd197534d3
+INDEX
+    id: 0
+    port: ArchitectureComponents-Main
+    name: X86
+    version: 0.2.0
+    checksum: 33308251fad88230c3ee746068f45e685be91fecaca4ad943319267d9cbd3d427eca8629ef209abd16a8aeba5ccfd09bb06cc95f818117afae5bdafd197534d3
+    branches:
+BRANCHES
